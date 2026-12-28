@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - Fixed transmit problem (76ac8fb)
 - Added images (b34dedf)
 - Format (ac53923)

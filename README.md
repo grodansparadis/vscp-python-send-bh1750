@@ -1,5 +1,7 @@
 # vscp-python-send-bh1750
 
+**Documentation:** <https://docs.vscp.org/>
+
 Send Illuminance readings in lux from a BH1750 sensor to a VSCP daemon as a [level II illuminance measurement event](https://grodansparadis.github.io/vscp-doc-spec/#/./class2.measurement_str?id=type25).
 
 ![](./images/bh1750.jpg)
